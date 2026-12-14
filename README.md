@@ -50,4 +50,8 @@ On macOS the Remote folder is `~/Library/Application Support/Propellerhead Softw
 
 ## Credits
 
-Original Console 1 Remote codec by Birgit Jauernig (2016). Modified codec and remote maps by azimuthsound. No licence is given for this repository, because the codec builds on someone else's work.
+Original Console 1 Remote codec by Birgit Jauernig (2016). Modified codec and remote maps by azimuthsound.
+
+## Licence
+
+MIT for my own work (the remote maps and my changes to the codec), see `LICENSE`. The original codec parts by Birgit Jauernig remain under the original author's terms.
